@@ -4,8 +4,14 @@ this project test the odds of 50000 groups
 50 result and each contains 1000 group of 23 people:
 		result:	522/1000
 			0.522
+
+***
+
 		result:	513/1000
 			0.513
+
+***
+
 		result:	501/1000
 			0.501
 		result:	503/1000
